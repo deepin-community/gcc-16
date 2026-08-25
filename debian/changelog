@@ -1,3 +1,10 @@
+gcc-16 (16.2.0-1deepin1) unstable; urgency=medium
+
+  * enable pie for deepin/uos
+  * set rva23 baseline
+
+ -- Chang Yang <yangchang@deepin.org>  Tue, 25 Aug 2026 20:22:34 +0800
+
 gcc-16 (16.2.0-1) unstable; urgency=medium
 
   * GCC 16.2.0 release.
