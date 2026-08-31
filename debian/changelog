@@ -1,3 +1,10 @@
+gcc-16 (16.2.0-1deepin2) unstable; urgency=medium
+
+  * RISC-V: Add basic Spacemit-X100 core support
+  * RISC-V: Add basic Spacemit-A100 core support
+
+ -- Chang Yang <yangchang@deepin.org>  Mon, 31 Aug 2026 11:19:58 +0800
+
 gcc-16 (16.2.0-1deepin1) unstable; urgency=medium
 
   * enable pie for deepin/uos
